@@ -1,0 +1,51 @@
+{
+  "wygenerowano": "2026-12-13T17:55:36",
+  "zrodlo": "szablon-danych-jajomaty.xlsx",
+  "lokalizacje": [
+    {
+      "id": "PRZ-001",
+      "nazwa": "Jajomat przy sklepie",
+      "ulica": "ul. Przykładowa",
+      "numer": "12",
+      "kod": "00-001",
+      "miejscowosc": "Przykładów",
+      "punkt_orientacyjny": "przy parkingu, od strony wejścia do sklepu",
+      "status_punktu": "wkrotce",
+      "status_jajek": "dostepne",
+      "aktualizacja": "2026-12-07T07:30:00",
+      "zrodlo": "databox",
+      "zdjecie": null,
+      "przyklad": true
+    },
+    {
+      "id": "PRZ-002",
+      "nazwa": "Jajomat przy osiedlu",
+      "ulica": "ul. Wzorcowa",
+      "numer": "5A",
+      "kod": "00-002",
+      "miejscowosc": "Przykładów",
+      "punkt_orientacyjny": "przy wjeździe na osiedle, obok przystanku",
+      "status_punktu": "wkrotce",
+      "status_jajek": "koncza_sie",
+      "aktualizacja": "2026-12-07T08:15:00",
+      "zrodlo": "databox",
+      "zdjecie": null,
+      "przyklad": true
+    },
+    {
+      "id": "PRZ-003",
+      "nazwa": "Jajomat przy parkingu",
+      "ulica": "ul. Modelowa",
+      "numer": "3",
+      "kod": "00-003",
+      "miejscowosc": "Wzorcowo",
+      "punkt_orientacyjny": "na parkingu, przy oświetlonej wiacie",
+      "status_punktu": "wkrotce",
+      "status_jajek": "brak_danych",
+      "aktualizacja": null,
+      "zrodlo": "nieustalone",
+      "zdjecie": null,
+      "przyklad": true
+    }
+  ]
+}

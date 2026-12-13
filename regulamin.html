@@ -8,43 +8,51 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
-    
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cream: '#FDFBF7',
-                        'cream-dark': '#F4EFE6',
-                        forest: '#1B5E20',
-                        'forest-light': '#2E7D32',
-                        terracotta: '#E01616',
-                        wood: '#A0522D',
-                        sun: '#FBC02D'
-                    },
-                    fontFamily: {
-                        serif: ['Playfair Display', 'serif'],
-                        sans: ['Source Sans Pro', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <script src="assets/js/tw-config.js"></script>
+    <script src="assets/js/konfiguracja.js"></script>
+    <link rel="stylesheet" href="assets/css/site.css">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body class="bg-cream font-sans text-forest antialiased">
     
-    <nav class="fixed w-full z-50 bg-cream/95 backdrop-blur-sm border-b border-wood/20 h-20 flex items-center">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-between items-center">
-            <a href="index.html" class="flex items-center space-x-2">
-                <i data-lucide="egg" class="w-8 h-8 text-sun"></i>
-                <span class="font-serif text-2xl font-bold text-forest">Pan Kurka</span>
-            </a>
-            <a href="index.html" class="text-forest hover:text-terracotta transition-colors font-medium flex items-center gap-2">
-                <i data-lucide="arrow-left" class="w-4 h-4"></i> Powrót do strony
-            </a>
+    <nav class="fixed w-full z-50 bg-cream/95 backdrop-blur-sm border-b border-wood/20 transition-all duration-300" id="navbar" aria-label="Menu główne">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2" aria-label="Pan Kurka – strona główna">
+                    <i data-lucide="egg" class="w-8 h-8 text-sun"></i>
+                    <span class="font-serif text-2xl font-bold text-forest">Pan Kurka</span>
+                </a>
+
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html#o-nas" class="pk-nav-link text-forest hover:text-terracotta transition-colors font-medium">O nas</a>
+                    <a href="index.html#produkty" class="pk-nav-link text-forest hover:text-terracotta transition-colors font-medium">Produkty</a>
+                    <a href="index.html#aplikacja" class="pk-nav-link text-forest hover:text-terracotta transition-colors font-medium">Aplikacja</a>
+                    <a href="jajomaty.html" class="pk-nav-link text-forest hover:text-terracotta transition-colors font-medium">Jajomaty <span class="pk-badge-wkrotce">Wkrótce</span></a>
+                    <a href="index.html#kontakt" class="bg-terracotta text-white px-6 py-3 rounded-full hover:bg-terracotta-light transition-all transform hover:scale-105 font-semibold shadow-lg whitespace-nowrap">
+                        Sprawdź dostępność
+                    </a>
+                </div>
+
+                <button type="button" class="lg:hidden text-forest w-12 h-12 -mr-3 flex items-center justify-center" id="mobile-menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Otwórz menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="lg:hidden hidden bg-cream border-t border-wood/20" id="mobile-menu">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="index.html#o-nas" class="pk-nav-link block px-3 py-3 text-forest hover:text-terracotta font-medium">O nas</a>
+                <a href="index.html#produkty" class="pk-nav-link block px-3 py-3 text-forest hover:text-terracotta font-medium">Produkty</a>
+                <a href="index.html#aplikacja" class="pk-nav-link block px-3 py-3 text-forest hover:text-terracotta font-medium">Aplikacja</a>
+                <a href="jajomaty.html" class="pk-nav-link block px-3 py-3 text-forest hover:text-terracotta font-medium">Jajomaty <span class="pk-badge-wkrotce">Wkrótce</span></a>
+                <a href="index.html#kontakt" class="block px-3 py-3 text-terracotta font-semibold">Sprawdź dostępność</a>
+            </div>
         </div>
     </nav>
 
@@ -59,7 +67,7 @@
                         <p>Niniejszy regulamin określa zasady korzystania ze strony internetowej <span class="font-semibold">www.pankurka.pl</span>.</p>
                         <p class="mt-2 text-sm bg-cream p-4 rounded-xl border-l-4 border-terracotta">
                             <span class="font-bold">Właścicielem strony jest:</span><br>
-                            Nowogrodzki & Ostrowski, NIP: 6912594311<br>
+                            Nowogrodzki &amp; Ostrowski, NIP: 6912594311<br>
                             Kontakt: Kontakt@pankurka.pl
                         </p>
                         <p class="mt-2">Każdy użytkownik korzystający ze strony zobowiązany jest do przestrzegania niniejszego regulaminu.</p>
@@ -130,6 +138,6 @@
         </div>
     </footer>
 
-    <script>lucide.createIcons();</script>
+    <script src="script.js"></script>
 </body>
 </html>
