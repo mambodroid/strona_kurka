@@ -2,30 +2,6 @@
  * Pan Kurka - Skrypt obsługujący interakcje na stronie
  */
 
-// --- 0. KONFIGURACJA: plakietka „Wkrótce” i placeholdery (assets/js/konfiguracja.js) ---
-(function zastosujKonfiguracje() {
-    const konfig = window.PK_KONFIG;
-    if (!konfig) return;
-    if (konfig.POKAZ_PLAKIETKE_WKROTCE === false) {
-        document.documentElement.classList.add('pk-bez-wkrotce');
-    }
-    const podmien = () => {
-        const ph = konfig.PLACEHOLDERY || {};
-        document.querySelectorAll('[data-ph]').forEach(el => {
-            const wartosc = ph[el.dataset.ph];
-            if (typeof wartosc === 'string' && wartosc.trim() !== '') {
-                el.textContent = wartosc;
-                el.classList.remove('ph');
-            }
-        });
-    };
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', podmien);
-    } else {
-        podmien();
-    }
-})();
-
 document.addEventListener('DOMContentLoaded', () => {
     // --- 1. OBSŁUGA MENU MOBILNEGO ---
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');

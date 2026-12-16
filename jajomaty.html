@@ -13,7 +13,7 @@
     <meta property="og:url" content="https://pankurka.pl/jajomaty.html">
     <meta property="og:title" content="Jajomaty Pan Kurka — świeże jajka 24/7 w Twojej okolicy">
     <meta property="og:description" content="Jajomaty Pan Kurka wkrótce w Twojej okolicy — świeże jajka 24/7, codziennie. Jajka klasy 0 i 1 prosto od rolnika, bez pośredników: odbierz samoobsługowo z jajomatu albo zamów dostawę autkiem pod drzwi.">
-    <!-- TYMCZASOWA GRAFIKA – do podmiany (kadr grafiki jajomatu z makiety; generuje tools/obrazy-webp.py) -->
+    <!-- TYMCZASOWA GRAFIKA – do podmiany -->
     <meta property="og:image" content="https://pankurka.pl/img/og-jajomaty.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -27,7 +27,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="assets/js/tw-config.js"></script>
-    <script src="assets/js/konfiguracja.js"></script>
     <link rel="stylesheet" href="assets/css/site.css">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -77,14 +76,14 @@
             <div class="px-5 py-12 sm:px-10 lg:px-12 xl:pl-20 flex flex-col justify-center items-start gap-6 order-last lg:order-first">
                 <span class="pk-tag pk-tag-wkrotce">Wkrótce · Świeże jajka 24/7</span>
                 <h1 class="font-serif text-4xl sm:text-5xl font-bold text-forest-deep leading-tight">Jajomaty — <em class="text-[#9a6b00] pr-2">wkrótce</em> w Twojej okolicy</h1>
-                <p class="text-lg md:text-xl text-forest/80 leading-relaxed">Obok dostawy autkiem przygotowujemy nowoczesne zielone jajomaty Pan Kurka: samoobsługowe punkty, w których kupisz świeże jajka prosto od rolnika o każdej porze — <strong>24/7, codziennie</strong>. Pierwsze lokalizacje ogłosimy na tej stronie. Płatność kartą lub BLIK-iem.</p>
+                <p class="text-lg md:text-xl text-forest/80 leading-relaxed">Obok dostawy autkiem przygotowujemy nowoczesne zielone jajomaty Pan Kurka: samoobsługowe punkty, w których kupisz świeże jajka prosto od rolnika o każdej porze — <strong>24/7, codziennie</strong>. Pierwsze lokalizacje ogłosimy na tej stronie.</p>
                 <div class="flex flex-col sm:flex-row flex-wrap gap-3 w-full sm:w-auto pk-btn-rzad">
                     <a href="tel:+48661949498" class="pk-btn pk-btn-sun"><i data-lucide="phone-call" class="w-5 h-5"></i>Zadzwoń: 661 94 94 98</a>
                     <a href="#jak-dziala" class="pk-btn pk-btn-outline">Jak to będzie działać?</a>
                 </div>
             </div>
             <div class="relative min-h-[260px] sm:min-h-[340px] order-first lg:order-last">
-                <!-- TYMCZASOWA GRAFIKA – do podmiany (nowoczesny zielony jajomat z kogutem, z makiety) -->
+                <!-- TYMCZASOWA GRAFIKA – do podmiany -->
                 <img src="img/webp/jajomat-1280.webp"
                      srcset="img/webp/jajomat-640.webp 640w, img/webp/jajomat-1280.webp 1280w"
                      sizes="(min-width: 1024px) 50vw, 100vw" width="1280" height="853" fetchpriority="high"
@@ -109,7 +108,7 @@
                     <li class="bg-white rounded-[1.5rem] p-7 shadow-md border border-wood/10">
                         <span class="pk-numer mb-4" aria-hidden="true">2</span>
                         <h3 class="font-serif text-2xl font-bold text-forest mb-2">Zapłać</h3>
-                        <p class="text-forest/80 leading-relaxed">Płacisz na miejscu w jajomacie kartą lub BLIK-iem.</p>
+                        <p class="text-forest/80 leading-relaxed">Płacisz na miejscu w jajomacie. Metody płatności ogłosimy przed startem.</p>
                     </li>
                     <li class="bg-white rounded-[1.5rem] p-7 shadow-md border border-wood/10">
                         <span class="pk-numer mb-4" aria-hidden="true">3</span>
@@ -117,39 +116,24 @@
                         <p class="text-forest/80 leading-relaxed">Po płatności odbierasz karton jajek ze skrytki jajomatu. Zabierasz jajka i gotowe — smacznego!</p>
                     </li>
                 </ol>
-                <p class="mt-6 bg-[#fff3cf] border border-[#ecd27a] rounded-2xl px-5 py-4 text-[#6b4e00]">Jajomaty będą działać <strong>24/7, codziennie</strong>. Grafika przedstawia proponowany wygląd jajomatu. Płatność kartą lub BLIK-iem.</p>
+                <p class="mt-6 bg-[#fff3cf] border border-[#ecd27a] rounded-2xl px-5 py-4 text-[#6b4e00]">Jajomaty będą działać <strong>24/7, codziennie</strong>. Grafika przedstawia proponowany wygląd jajomatu.</p>
             </div>
         </section>
 
-        <!-- 3. Lokalizacje (dane: data/jajomaty.json, skrypt: assets/js/jajomaty.js) -->
+        <!-- 3. Lokalizacje -->
         <section id="lokalizacje" class="pb-16 md:pb-20 bg-cream">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center">
                     <span class="text-terracotta font-semibold tracking-wider uppercase text-sm">Lokalizacje</span>
-                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-forest mt-2 mb-4">Lokalizacje jajomatów</h2>
-                    <p class="text-lg text-forest/70 max-w-2xl mx-auto">Nowość! Jajomaty Pana Kurki. Przy każdym czynnym jajomacie pokażemy jeden wspólny status dostępności jajek dla całego jajomatu, z godziną ostatniej aktualizacji.</p>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-forest mt-2">Lokalizacje jajomatów</h2>
                 </div>
 
-                <p id="pk-lok-podglad-info" class="pk-podglad-info" hidden>Lokalizacje przykładowe — do czasu startu. Podgląd lokalny: karty z plakietką „Przykład” nie są widoczne na stronie publicznej.</p>
-
-                <div id="pk-lok-legenda" class="pk-legenda" role="note" aria-label="Możliwe statusy dostępności jajek" hidden>
-                    <strong>Status jajek:</strong>
-                    <span class="pk-avail dostepne"><span class="pk-avail-ikona" aria-hidden="true">✓</span>Dostępne</span>
-                    <span class="pk-avail koncza_sie"><span class="pk-avail-ikona" aria-hidden="true">!</span>Kończą się</span>
-                    <span class="pk-avail brak_chwilowo"><span class="pk-avail-ikona" aria-hidden="true">✕</span>Brak chwilowo</span>
-                    <span class="pk-avail brak_danych"><span class="pk-avail-ikona" aria-hidden="true">?</span>Brak danych</span>
-                    <span class="pk-legenda-nota">Przy „Brak danych” zadzwoń: <a href="tel:+48661949498" class="underline whitespace-nowrap">661 94 94 98</a></span>
-                </div>
-
-                <div id="pk-lok-pusto" class="pk-lok-pusto">
-                    <h3 class="font-serif text-2xl md:text-3xl font-bold text-forest mb-3">Pierwsze lokalizacje ogłosimy wkrótce na tej stronie</h3>
-                    <p class="text-[#6b4e00] mb-6">Chcesz wiedzieć, gdzie i kiedy stanie pierwszy jajomat, albo masz miejsce, w którym mógłby stanąć? Zadzwoń do nas.</p>
+                <div class="pk-info-wkrotce">
+                    <p class="font-serif text-2xl md:text-3xl font-bold text-forest mb-6">Pierwsze lokalizacje ogłosimy wkrótce na tej stronie.</p>
                     <div class="pk-btn-rzad">
                         <a href="tel:+48661949498" class="pk-btn pk-btn-zielony"><i data-lucide="phone-call" class="w-5 h-5"></i>Zadzwoń: 661 94 94 98</a>
                     </div>
                 </div>
-
-                <div id="pk-lok-lista" class="pk-lok-lista" aria-live="polite" hidden></div>
             </div>
         </section>
 
@@ -157,20 +141,18 @@
         <section id="produkty-jajomat" class="py-16 md:py-20 bg-parchment">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8">
                 <article class="min-w-0 bg-[#fffdf6] rounded-[1.5rem] p-6 sm:p-7 md:p-8 border border-wood/15 shadow-sm">
-                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-4">Produkty i płatności</h2>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-4">Produkty</h2>
                     <div class="flex flex-wrap gap-x-4 gap-y-2 items-center py-3 border-b border-wood/15">
                         <img src="img/webp/hqklasa0-128.webp" width="64" height="64" loading="lazy" alt="Karton jajek Pan Kurka klasa 0" class="w-16 h-16 rounded-xl object-cover border border-wood/15 flex-none">
                         <span class="flex-1 min-w-[9rem]"><strong>Jajka klasy 0</strong> (chów ekologiczny)</span>
-                        <span class="font-bold whitespace-nowrap">X zł</span>
                     </div>
                     <div class="flex flex-wrap gap-x-4 gap-y-2 items-center py-3 border-b border-wood/15">
                         <img src="img/webp/hqklasa1-128.webp" width="64" height="64" loading="lazy" alt="Karton jajek Pan Kurka klasa 1" class="w-16 h-16 rounded-xl object-cover border border-wood/15 flex-none">
                         <span class="flex-1 min-w-[9rem]"><strong>Jajka klasy 1</strong> (wolny wybieg)</span>
-                        <span class="font-bold whitespace-nowrap">Y zł</span>
                     </div>
                     <div class="flex flex-wrap justify-between gap-3 py-3 border-b border-wood/15">
                         <span>Płatności w jajomacie</span>
-                        Karta / BLIK
+                        <span>Metody płatności ogłosimy przed startem</span>
                     </div>
                     <div class="flex flex-wrap justify-between gap-3 py-3">
                         <span>Godziny jajomatów</span>
@@ -187,7 +169,6 @@
                     <ul class="list-disc pl-5 space-y-2 text-forest/80">
                         <li>Jajomaty czynne 24/7, codziennie — także w nocy i w weekendy</li>
                         <li>Jajomaty uzupełniane regularnie, stany monitorowane</li>
-                        <li>Jeden wspólny status dostępności jajek dla całego jajomatu na karcie lokalizacji, z godziną ostatniej aktualizacji</li>
                         <li>Problem z zakupem? Zadzwoń: <a href="tel:+48661949498" class="font-bold underline whitespace-nowrap">661 94 94 98</a></li>
                     </ul>
                 </article>
@@ -208,7 +189,7 @@
                     </details>
                     <details>
                         <summary>Gdzie staną pierwsze jajomaty?</summary>
-                        <p>Lokalizacje ogłosimy na tej stronie, gdy tylko będą potwierdzone — z precyzyjnym adresem (ulica, numer, kod pocztowy, miejscowość), punktem orientacyjnym i przyciskiem „Nawiguj”.</p>
+                        <p>Pierwsze lokalizacje ogłosimy wkrótce na tej stronie. Chcesz wiedzieć więcej? Zadzwoń: <a href="tel:+48661949498" class="font-bold underline whitespace-nowrap">661 94 94 98</a>.</p>
                     </details>
                     <details>
                         <summary>Nie ma jajomatu w mojej okolicy — co mogę zrobić?</summary>
@@ -224,15 +205,11 @@
                     </details>
                     <details>
                         <summary>Jak będzie wyglądał zakup w jajomacie?</summary>
-                        <p>Wybierasz karton jajek na ekranie jajomatu, płacisz kartą lub BLIK-iem i odbierasz jajka ze skrytki.</p>
+                        <p>Wybierasz karton jajek na ekranie jajomatu, płacisz na miejscu i odbierasz jajka ze skrytki. Metody płatności ogłosimy przed startem.</p>
                     </details>
                     <details>
                         <summary>Czy jajka w jajomacie będą świeże i regularnie uzupełniane?</summary>
                         <p>Tak — to te same jajka co w dostawie autkiem, od kur z wolnego wybiegu, bez pośredników. Jajomaty czynne 24/7 będziemy uzupełniać regularnie i monitorować ich stany.</p>
-                    </details>
-                    <details>
-                        <summary>Czy przed wyjazdem sprawdzę, czy w jajomacie są jajka?</summary>
-                        <p>Tak — przy każdym czynnym jajomacie na liście pokażemy <strong>jeden wspólny status dostępności jajek dla całego jajomatu</strong>: <strong>Dostępne</strong>, <strong>Kończą się</strong>, <strong>Brak chwilowo</strong> albo <strong>Brak danych</strong>, wraz z godziną ostatniej aktualizacji statusu. Gdy status to „Brak danych”, zadzwoń do nas: <a href="tel:+48661949498" class="font-bold underline whitespace-nowrap">661 94 94 98</a>.</p>
                     </details>
                     <details>
                         <summary>Czy dostawa autkiem nadal będzie działać?</summary>
@@ -319,6 +296,5 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="assets/js/jajomaty.js"></script>
 </body>
 </html>

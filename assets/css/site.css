@@ -1,6 +1,6 @@
 /* =====================================================================
    Pan Kurka – wspólne style (uzupełnienie Tailwind CDN)
-   Kolory = obecne tokeny strony (assets/js/tw-config.js).
+   Kolory = tokeny Tailwind ze strony (assets/js/tw-config.js).
    ===================================================================== */
 :root {
     --pk-zielen-ciemna: #0d3b13;  /* tło hero i pasów (forest-deep) */
@@ -9,11 +9,7 @@
     --pk-zielen-tlo: #e7efdd;
     --pk-slonce: #FBC02D;         /* sun */
     --pk-slonce-tlo: #fff3cf;
-    --pk-czerwien: #E01616;       /* terracotta – CTA */
-    --pk-krem: #FDFBF7;
     --pk-papier: #fffdf6;
-    --pk-tekst: #1e2c1e;
-    --pk-szary: #55634f;
     --pk-linia: #ddd8c4;
     --pk-promien: 18px;
 }
@@ -28,10 +24,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
     border-radius: 6px;
 }
 .bg-forest a:focus-visible, .bg-forest-deep a:focus-visible, .pk-ciemne a:focus-visible { outline-color: #fff; }
-.pk-sr-only {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-}
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto !important; }
     *, *::before, *::after {
@@ -47,9 +39,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
     line-height: 1.4; border-radius: 999px; padding: 1px 8px; margin-left: 2px; vertical-align: 2px;
     white-space: nowrap;
 }
-/* Po starcie jajomatów: POKAZ_PLAKIETKE_WKROTCE = false (assets/js/konfiguracja.js)
-   albo klasa pk-bez-wkrotce na <html>. */
-.pk-bez-wkrotce .pk-badge-wkrotce { display: none; }
 .pk-nav-link { position: relative; white-space: nowrap; }
 .pk-nav-link[aria-current="page"] { font-weight: 700; }
 .pk-nav-link[aria-current="page"]::after {
@@ -57,13 +46,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
     border-radius: 3px; background: var(--pk-slonce);
 }
 #mobile-menu .pk-nav-link[aria-current="page"]::after { left: 12px; right: auto; width: 72px; bottom: 2px; }
-
-/* ---------- placeholdery do uzupełnienia ---------- */
-.ph {
-    max-width: 100%;
-    display: inline-block; background: #fff8e1; border: 1.5px dashed #c99700; color: #7a5600;
-    border-radius: 8px; padding: 0 8px; font-weight: 700; font-size: .94em; line-height: 1.5;
-}
 
 /* ---------- przyciski ---------- */
 .pk-btn {
@@ -76,8 +58,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .pk-btn-sun:hover { background: #facc15; }
 .pk-btn-zielony { background: var(--pk-zielen); color: #fff; }
 .pk-btn-zielony:hover { background: var(--pk-zielen-jasna); }
-.pk-btn-czerwony { background: var(--pk-czerwien); color: #fff; box-shadow: 0 8px 20px rgba(224,22,22,.25); }
-.pk-btn-czerwony:hover { background: #c81212; }
 .pk-btn-ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.8); }
 .pk-btn-ghost:hover { background: rgba(255,255,255,.1); }
 .pk-btn-outline { background: #fff; color: var(--pk-zielen); border: 2px solid var(--pk-zielen); }
@@ -109,7 +89,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .pk-tag-teraz { background: var(--pk-zielen-tlo); color: var(--pk-zielen-ciemna); }
 .pk-tag-wkrotce { background: var(--pk-slonce-tlo); color: #7a5600; }
-.pk-tag-przyklad { background: var(--pk-slonce-tlo); color: #7a5600; font-size: 11px; padding: 3px 10px; }
 
 /* ---------- kroki ---------- */
 .pk-numer {
@@ -119,78 +98,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .pk-numer-maly { width: 32px; height: 32px; font-size: 16px; font-family: inherit; font-weight: 800; }
 
-/* ---------- lista lokalizacji ---------- */
-.pk-lok-lista { display: grid; gap: 16px; max-width: 920px; margin: 24px auto 0; }
-.pk-lok {
-    background: var(--pk-papier); border: 1px solid var(--pk-linia); border-radius: var(--pk-promien);
-    padding: 22px 24px; display: flex; gap: 20px; align-items: center;
-}
-.pk-lok.pk-lok-przyklad { border: 1.5px dashed #b9b294; }
-.pk-lok.pk-lok-niedostepny { background: #f1f1ee; color: #555; }
-.pk-lok.pk-lok-niedostepny .pk-lok-ikona { background: #8a8a85; }
-.pk-lok.pk-lok-niedostepny h3 { color: #4a4a4a; }
-.pk-lok-ikona {
-    flex: none; width: 74px; height: 74px; border-radius: 16px; background: var(--pk-zielen-ciemna);
-    display: flex; align-items: center; justify-content: center;
-}
-.pk-lok-ikona svg { width: 40px; height: 40px; }
-.pk-lok-foto { flex: none; width: 96px; height: 96px; border-radius: 14px; object-fit: cover; border: 1px solid var(--pk-linia); }
-.pk-lok-glowna { flex: 1; min-width: 0; }
-.pk-lok-gora { display: flex; gap: 8px 10px; align-items: center; flex-wrap: wrap; }
-.pk-lok-gora h3 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 22px; color: var(--pk-zielen-ciemna); line-height: 1.15; }
-.pk-status-punktu { font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 4px 11px; white-space: nowrap; }
-.pk-status-punktu.czynny_24_7 { background: var(--pk-zielen-tlo); color: var(--pk-zielen-ciemna); }
-.pk-status-punktu.wkrotce { background: var(--pk-slonce-tlo); color: #7a5600; }
-.pk-status-punktu.czasowo_niedostepny { background: #e2e2e2; color: #3d3d3d; }
-.pk-lok-adres { margin: 8px 0 2px; font-weight: 700; font-size: 16.5px; color: var(--pk-tekst); }
-.pk-lok-punkt { margin: 0; color: #3d4a38; font-size: 15px; }
-.pk-lok-boczna { flex: none; }
-.pk-btn-nawiguj {
-    display: inline-flex; align-items: center; justify-content: center; gap: 9px; background: var(--pk-zielen);
-    color: #fff; font-weight: 800; font-size: 16px; text-decoration: none; border-radius: 12px;
-    padding: 12px 26px; min-height: 50px; box-shadow: 0 6px 16px rgba(23,99,43,.3);
-}
-.pk-btn-nawiguj:hover { background: var(--pk-zielen-jasna); }
-.pk-btn-nawiguj .pk-strzalka { color: var(--pk-slonce); font-size: 19px; line-height: 1; }
-@media (max-width: 767px) {
-    .pk-lok { flex-direction: column; align-items: stretch; }
-    .pk-lok-boczna, .pk-btn-nawiguj { width: 100%; }
-    .pk-lok-foto { width: 100%; height: 180px; }
-}
-
-/* status dostępności jajek – kolor + tekst + kształt ikony */
-.pk-dostepnosc { margin: 12px 0 0; display: flex; gap: 6px 12px; flex-wrap: wrap; align-items: center; }
-.pk-avail {
-    display: inline-flex; align-items: center; gap: 7px; font-weight: 800; font-size: 14.5px;
-    border: 1.5px solid; border-radius: 999px; padding: 4px 13px 4px 6px;
-}
-.pk-avail-ikona {
-    width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
-    color: #fff; font-size: 12px; font-weight: 900; line-height: 1; flex: none;
-}
-.pk-avail.dostepne { background: #e3f2df; color: #14532d; border-color: #9cc79a; }
-.pk-avail.dostepne .pk-avail-ikona { background: #1e7d32; }
-.pk-avail.koncza_sie { background: var(--pk-slonce-tlo); color: #6b4c00; border-color: #ecd27a; }
-.pk-avail.koncza_sie .pk-avail-ikona { background: #b37d00; border-radius: 4px; }
-.pk-avail.brak_chwilowo { background: #fdecec; color: #8a1414; border-color: #f3b8b8; }
-.pk-avail.brak_chwilowo .pk-avail-ikona { background: #c62828; }
-.pk-avail.brak_danych { background: #efefef; color: #3d3d3d; border-color: #cfcfcf; }
-.pk-avail.brak_danych .pk-avail-ikona { background: #6b6b6b; }
-.pk-avail-czas { color: var(--pk-szary); font-size: 13.5px; font-weight: 600; }
-.pk-avail-tel { white-space: nowrap; font-size: 14px; font-weight: 700; color: var(--pk-zielen); }
-.pk-legenda {
-    max-width: 920px; margin: 20px auto 0; display: flex; gap: 8px 10px; flex-wrap: wrap;
-    align-items: center; justify-content: center; text-align: center;
-}
-.pk-legenda-nota { color: var(--pk-szary); font-size: 14px; font-weight: 600; }
-
-.pk-lok-pusto {
+/* ---------- lokalizacje: informacja „wkrótce” ---------- */
+.pk-info-wkrotce {
     max-width: 760px; margin: 28px auto 0; background: var(--pk-slonce-tlo); border: 1px solid #ecd27a;
     border-radius: var(--pk-promien); padding: 28px 24px; text-align: center;
-}
-.pk-podglad-info {
-    max-width: 920px; margin: 24px auto 0; background: #fdecec; border: 2px dashed #c62828; color: #7a1010;
-    border-radius: 14px; padding: 12px 18px; font-weight: 700; text-align: center;
 }
 
 /* ---------- FAQ (details/summary) ---------- */
